@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Galactic Shooter</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>GALACTIC SHOOTER</h1>
+        <p>A / ←: Esquerda | D / →: Direita | ESPAÇO: Atirar | P: Pausar</p>
+    </header>
+
+    <div class="hud">
+        <span>Pontos: <strong id="score">0</strong></span>
+        <span>Vidas: <strong id="lives">3</strong></span>
+        <span>Onda: <strong id="waves">1</strong></span>
+    </div>
+
+    <div class="game-container">
+        <canvas id="game" width="480" height="640"></canvas>
+    </div>
+
+    <p class="instructions">
+        Destrua as naves inimigas e sobreviva o maior tempo possível!
+    </p>
+
+    <script src="games.js"></script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galactic Shooter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>GALACTIC SHOOTER</h1>
+        <p>A / ←: Esquerda | D / →: Direita | ESPAÇO: Atirar</p>
+    </header>
+
+    <div class="hud">
+        <span>Pontos: <strong id="score">0</strong></span>
+        <span>Vidas: <strong id="lives">3</strong></span>
+        <span>Onda: <strong id="waves">1</strong></span>
+    </div>
+
+    <!-- Recorde -->
+    <div class="record">
+        🏆 Recorde: <strong id="highScore">0</strong>
+        | Jogador: <strong id="playerName">---</strong>
+    </div>
+
+    <div class="game-container">
+        <canvas id="game" width="480" height="640"></canvas>
+    </div>
+
+    <p class="instructions">
+        Destrua as naves inimigas e faça a maior pontuação!
+    </p>
+
+    <script src="game.js"></script>
+
+</body>
+</html>
